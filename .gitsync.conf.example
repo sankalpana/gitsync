@@ -1,0 +1,10 @@
+# 2-level example:
+# HIERARCHY_LEVELS=2
+# BASE_BRANCH=master
+# REMOTE=origin
+
+# 3-level example:
+HIERARCHY_LEVELS=3
+MAIN_FEATURE=Feature-branch
+FEATURE=Developer-feature-branch
+REMOTE=origin
